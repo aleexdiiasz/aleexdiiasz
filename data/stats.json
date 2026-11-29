@@ -1,18 +1,18 @@
 {
   "username": "aleexdiiasz",
-  "generated_at": "2026-11-28T15:39:47+00:00",
+  "generated_at": "2026-11-29T15:40:30+00:00",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
   "totals": {
-    "contributions": 558,
-    "active_days": 72,
-    "days": 371,
+    "contributions": 559,
+    "active_days": 71,
+    "days": 365,
     "exact_counts": true
   },
   "streaks": {
-    "current": 11,
+    "current": 12,
     "longest": 30
   },
   "best_day": {
@@ -35,7 +35,7 @@
     },
     {
       "name": "Python",
-      "bytes": 479,
+      "bytes": 451,
       "repos": 1,
       "share": 0.2
     },
@@ -53,41 +53,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "level": 0,
-      "count": null
-    },
-    {
-      "date": "2025-11-24",
-      "level": 0,
-      "count": null
-    },
-    {
-      "date": "2025-11-25",
-      "level": 0,
-      "count": null
-    },
-    {
-      "date": "2025-11-26",
-      "level": 1,
-      "count": 1
-    },
-    {
-      "date": "2025-11-27",
-      "level": 0,
-      "count": null
-    },
-    {
-      "date": "2025-11-28",
-      "level": 1,
-      "count": 1
-    },
-    {
-      "date": "2025-11-29",
-      "level": 0,
-      "count": null
-    },
     {
       "date": "2025-11-30",
       "level": 0,
@@ -1905,6 +1870,11 @@
     },
     {
       "date": "2026-11-28",
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2026-11-29",
       "level": 0,
       "count": null
     }
